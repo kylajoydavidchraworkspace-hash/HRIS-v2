@@ -1,0 +1,8 @@
+{
+  "name": "phlink-vercel-fix",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo \"Building...\" && mkdir -p build && cp -r build_template/* build || true",
+    "start": "serve -s build"
+  }
+}
